@@ -1,5 +1,4 @@
 import 'dart:convert';
-import 'dart:typed_data';
 
 import 'package:dio/dio.dart';
 import 'package:flutter/services.dart';
@@ -9,12 +8,12 @@ import 'notice_local_storage.dart';
 
 class MockNoticesAdapter implements HttpClientAdapter {
   MockNoticesAdapter({
-    required NoticeLocalStorage localStorage,
+    required this.localStorage,
     this.loadDelay = const Duration(seconds: 5),
     this.saveDelay = const Duration(milliseconds: 500),
-  }) : _localStorage = localStorage;
+  });
 
-  final NoticeLocalStorage _localStorage;
+  final NoticeLocalStorage localStorage;
   final Duration loadDelay;
   final Duration saveDelay;
 
@@ -30,7 +29,7 @@ class MockNoticesAdapter implements HttpClientAdapter {
         .map((e) => Map<String, dynamic>.from(e as Map))
         .toList();
 
-    final savedFlags = await _localStorage.loadReadFlags();
+    final savedFlags = await localStorage.loadReadFlags();
     for (final item in list) {
       final id = item['id'] as String;
       if (savedFlags.containsKey(id)) {
@@ -46,7 +45,7 @@ class MockNoticesAdapter implements HttpClientAdapter {
       for (final item in _memoryNotices!)
         item['id'] as String: item['is_read'] as bool,
     };
-    await _localStorage.saveReadFlags(flags);
+    await localStorage.saveReadFlags(flags);
   }
 
   @override

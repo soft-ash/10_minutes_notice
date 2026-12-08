@@ -5,7 +5,7 @@ import 'notice_filter.dart';
 
 part 'notices_state.freezed.dart';
 
-@freezed
+@Freezed(makeCollectionsUnmodifiable: false)
 abstract class NoticesState with _$NoticesState {
   const NoticesState._();
 

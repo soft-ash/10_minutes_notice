@@ -32,18 +32,14 @@ NoticesRepository noticesRepository(Ref ref) {
 }
 
 class NoticesRepositoryImpl implements NoticesRepository {
-  NoticesRepositoryImpl({
-    required Dio dio,
-    required MockNoticesAdapter adapter,
-  }) : _dio = dio,
-       _adapter = adapter;
+  NoticesRepositoryImpl({required this.dio, required this.adapter});
 
-  final Dio _dio;
-  final MockNoticesAdapter _adapter;
+  final Dio dio;
+  final MockNoticesAdapter adapter;
 
   @override
   Future<List<Notice>> fetchNotices({bool unreadOnly = false}) async {
-    final response = await _dio.get<Map<String, dynamic>>(
+    final response = await dio.get<Map<String, dynamic>>(
       '/notices',
       queryParameters: unreadOnly ? {'filter': 'unread'} : null,
     );
@@ -55,27 +51,27 @@ class NoticesRepositoryImpl implements NoticesRepository {
 
   @override
   Future<void> markAsRead(String id) async {
-    await _dio.post<Map<String, dynamic>>('/notices/$id/read');
+    await dio.post<Map<String, dynamic>>('/notices/$id/read');
   }
 
   @override
   Future<void> markAsUnread(String id) async {
-    await _dio.post<Map<String, dynamic>>('/notices/$id/unread');
+    await dio.post<Map<String, dynamic>>('/notices/$id/unread');
   }
 
   @override
   Future<int> markAllAsRead() async {
-    final response = await _dio.post<Map<String, dynamic>>('/notices/read-all');
+    final response = await dio.post<Map<String, dynamic>>('/notices/read-all');
     return response.data?['updated'] as int? ?? 0;
   }
 
   @override
   void setFailNextLoadOnce(bool value) {
-    _adapter.failNextLoadOnce = value;
+    adapter.failNextLoadOnce = value;
   }
 
   @override
   void setFailNextSaveOnce(bool value) {
-    _adapter.failNextSaveOnce = value;
+    adapter.failNextSaveOnce = value;
   }
 }
