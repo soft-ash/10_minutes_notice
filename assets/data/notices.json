@@ -1,0 +1,133 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM. Please bring your geometry set and completed chapter 4 exercises.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে। অনুগ্রহ করে জ্যামিতি বক্স এবং অধ্যায় ৪-এর অনুশীলনী নিয়ে আসুন।",
+      "published_at": "09:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday. Regular schedule resumes on Tuesday at 8:30 AM.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে। মঙ্গলবার সকাল ৮:৩০ থেকে নিয়মিত ক্লাস চলবে।",
+      "published_at": "11:59:59",
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early with your student ID and admit card.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ছাত্র আইডি ও প্রবেশপত্র নিয়ে ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false,
+      "attachment_url": "https://school.example.edu/exams/model-test-2-routine.pdf",
+      "attachment_label_en": "Model Test 2 Routine.pdf",
+      "attachment_label_bn": "মডেল টেস্ট ২ রুটিন.pdf"
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes, faster notice loading, and improved Bangla font support.",
+      "body_bn": "সর্বশেষ ফিক্স, দ্রুত নোটিশ লোডিং এবং উন্নত বাংলা ফন্ট সাপোর্ট পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available in the student portal for revision.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন রিভিশনের জন্য স্টুডেন্ট পোর্টালে পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true,
+      "attachment_url": "https://school.example.edu/recordings/english-lecture-12",
+      "attachment_label_en": "Watch Recording",
+      "attachment_label_bn": "রেকর্ডিং দেখুন"
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত হয়েছে",
+      "body_en": "The final term exam routine has been published. Check your subject dates and room assignments carefully.",
+      "body_bn": "বার্ষিক পরীক্ষার রুটিন প্রকাশিত হয়েছে। অনুগ্রহ করে আপনার বিষয়ের তারিখ ও কক্ষ নম্বর যাচাই করুন।",
+      "published_at": "08:15:00",
+      "is_read": false,
+      "attachment_url": "https://school.example.edu/exams/final-routine.pdf",
+      "attachment_label_en": "Final Exam Routine.pdf",
+      "attachment_label_bn": "বার্ষিক পরীক্ষার রুটিন.pdf"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যুক্ত হয়েছে",
+      "body_en": "An extra Physics problem-solving session has been scheduled for Thursday at 6 PM.",
+      "body_bn": "বৃহস্পতিবার সন্ধ্যা ৬টায় পদার্থবিজ্ঞানের একটি অতিরিক্ত সমস্যা সমাধান ক্লাস নির্ধারণ করা হয়েছে।",
+      "published_at": "10:20:00",
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "ফি পরিশোধের অনুস্মারক",
+      "body_en": "Monthly tuition fee for the current term is due by the 15th. Please ignore if already paid.",
+      "body_bn": "চলতি মাসের টিউশন ফি ১৫ তারিখের মধ্যে পরিশোধ করার অনুরোধ করা হলো। ইতিমধ্যে পরিশোধ করে থাকলে উপেক্ষা করুন।",
+      "published_at": "12:10:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Science practical schedule",
+      "title_bn": "বিজ্ঞান ব্যবহারিক পরীক্ষার সময়সূচী",
+      "body_en": "Chemistry and Biology practical exams will be held in Lab 2 next week. Lab coats are mandatory.",
+      "body_bn": "আগামী সপ্তাহে ল্যাব ২-এ রসায়ন ও জীববিজ্ঞান ব্যবহারিক পরীক্ষা অনুষ্ঠিত হবে। ল্যাব কোট বাধ্যতামূলক।",
+      "published_at": "13:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Biology lab report deadline",
+      "title_bn": "জীববিজ্ঞান ল্যাব রিপোর্ট জমার শেষ সময়",
+      "body_en": "Submit your signed Biology lab notebook to the department office before 2 PM on Wednesday.",
+      "body_bn": "বুধবার দুপুর ২টার আগে স্বাক্ষরিত জীববিজ্ঞান ল্যাব খাতা বিভাগীয় অফিসে জমা দিন।",
+      "published_at": "14:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Library book return notice",
+      "title_bn": "লাইব্রেরির বই ফেরত দেওয়ার বিজ্ঞপ্তি",
+      "body_en": "All borrowed library books must be returned or renewed before the term exams begin.",
+      "body_bn": "টার্ম পরীক্ষা শুরু হওয়ার আগে লাইব্রেরি থেকে নেওয়া সকল বই ফেরত বা নবায়ন করতে হবে।",
+      "published_at": "15:15:00",
+      "is_read": true
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Quiz 3 results published",
+      "title_bn": "কুইজ ৩-এর ফলাফল প্রকাশিত",
+      "body_en": "Mathematics Quiz 3 marks are now available. Contact your teacher by Friday for any script review.",
+      "body_bn": "গণিত কুইজ ৩-এর নম্বর এখন দেখা যাচ্ছে। খাতা পুনর্মূল্যায়নের জন্য শুক্রবারের মধ্যে শিক্ষকের সাথে যোগাযোগ করুন।",
+      "published_at": "18:05:00",
+      "is_read": false
+    }
+  ]
+}
